@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Employee Portal</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Employee Directory</h1>
+
+  <!-- Admin Login -->
+  <div id="adminLogin">
+    <label>Enter Admin Code: <input type="password" id="adminCode"></label>
+    <button id="loginBtn">Login</button>
+  </div>
+
+  <!-- Settings Panel -->
+  <div id="settingsPanel" class="hidden">
+    <h2>Admin Settings</h2>
+    <p>Select employee to edit:</p>
+    <select id="employeeSelect"></select>
+
+    <div class="text-style-setting">
+      <label>Name: <input type="text" id="editName"></label>
+      <label>Name Color: <input type="color" id="nameColor"></label>
+      <label>Name Font Size: <input type="number" id="nameFontSize" min="10" max="50">px</label>
+    </div>
+
+    <div class="text-style-setting">
+      <label>Email: <input type="text" id="editEmail"></label>
+      <label>Email Color: <input type="color" id="emailColor"></label>
+      <label>Email Font Size: <input type="number" id="emailFontSize" min="10" max="30">px</label>
+    </div>
+
+    <div class="text-style-setting">
+      <label>Phone: <input type="text" id="editPhone"></label>
+      <label>Phone Color: <input type="color" id="phoneColor"></label>
+      <label>Phone Font Size: <input type="number" id="phoneFontSize" min="10" max="30">px</label>
+    </div>
+
+    <div class="text-style-setting">
+      <label>Notes: <input type="text" id="editNotes"></label>
+      <label>Notes Color: <input type="color" id="notesColor"></label>
+      <label>Notes Font Size: <input type="number" id="notesFontSize" min="10" max="30">px</label>
+    </div>
+
+    <div class="text-style-setting">
+      <label>Profile Picture: <input type="file" id="editPic" accept="image/*"></label>
+    </div>
+
+    <button id="saveEmployeeBtn">Save Employee</button>
+  </div>
+
+  <!-- Employee List -->
+  <div id="employeeList"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
